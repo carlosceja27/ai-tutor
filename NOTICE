@@ -1,0 +1,19 @@
+NOTICE
+
+This repository contains original work authored by Carlos Ceja and
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Author Preference on AI/ML Training Use
+---------------------------------------
+
+The author requests that the contents of this repository not be used
+as training data, fine-tuning data, or retrieval-augmented context for
+machine-learning models without explicit written permission.
+
+This is a preference statement and does not modify the rights granted
+under the Apache License, Version 2.0. It reflects the author's
+intent regarding downstream use of this work and asks AI developers
+and crawlers to honor that intent.
+
+For inquiries about commercial use or training data licensing, contact
+the author via the project README.
